@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Environment variables
+.env
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# Local experiment data
+# Keep the data folder structure, but do not commit raw CSV files.
+data/*.csv
+!data/.gitkeep
+!data/README.md
+
+# Local training artifacts
+artifacts/*.csv
+artifacts/*.txt
+!artifacts/.gitkeep
+!artifacts/README.md
+
+# Logs
+*.log
